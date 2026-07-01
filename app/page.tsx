@@ -88,7 +88,31 @@ export default function Home() {
           </p>
         </div>
       </section>
+{/* Contact Section */}
+<section className="py-20 bg-red-600 text-white text-center">
+  <h2 className="text-4xl font-bold">Contact Us</h2>
 
+  <p className="mt-6 text-xl">
+    📍 Jhamra Chowk
+  </p>
+
+  <p className="mt-2 text-xl">
+    🕒 11:00 AM – 11:00 PM
+  </p>
+
+  <p className="mt-2 text-xl">
+    📞 Phone Number Coming Soon
+  </p>
+
+<a
+  href="https://wa.me/923001234567"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-block mt-8 bg-white text-red-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100"
+>
+  Order on WhatsApp
+</a>
+</section>
     </main>
   );
 }
